@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+
+    <style>
+        body {
+            background-image: url('img3.jpg');
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Contact Form</h2>
+
+<h1 id="heading">Welcome!</h1>
+
+<form>
+
+    <label for="stuname">Name:</label><br>
+    <input type="text" id="stuname" name="stuname" required>
+
+    <br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required>
+
+    <br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" required></textarea>
+
+    <br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="18" max="60" required>
+
+    <br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" minlength="6" required>
+
+    <br><br>
+
+    <label for="phone">Phone No:</label><br>
+    <input type="tel" id="phone" pattern="[0-9]{10}" required>
+
+    <br><br>
+
+    
+    <button type="button" onclick="changeText()">Change Text</button>
+
+</form>
+
+<script>
+    function changeText() {
+        document.getElementById("heading").innerHTML = "Hello Rithanyaa!";
+    }
+</script>
+
+</body>
+</html>
